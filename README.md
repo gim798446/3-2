@@ -24,6 +24,6 @@
   <aside>부가 정보 (사이드바)</aside>
 
   <footer>
-    <p>© 2026 김한신</p>
+    <p>© 2026 김동건</p>
   </footer>
 </body>
